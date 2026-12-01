@@ -1,0 +1,214 @@
+
+/* Navigation Bar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: linear-gradient(135deg, #172d46, #2563eb);
+  color: white;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #7dd3fc;
+}
+
+/* General Pages */
+
+.home-page,
+.about-page,
+.contact-page {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 25px;
+}
+
+.home-page {
+  text-align: center;
+}
+
+.home-page h1,
+.about-page h1,
+.contact-page h1 {
+  margin-bottom: 15px;
+  color: #172d46;
+  font-size: 32px;
+}
+
+.home-page > p {
+  color: #64748b;
+  font-size: 17px;
+}
+
+/* Weather Controls */
+
+.weather-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.weather-controls label {
+  font-weight: bold;
+}
+
+.weather-controls select,
+.weather-controls button {
+  padding: 12px 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.weather-controls select {
+  background: white;
+}
+
+.weather-controls button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  transition: background 0.3s;
+}
+
+.weather-controls button:hover {
+  background: #1d4ed8;
+}
+
+/* Weather Card */
+
+.weather-card {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 40px 30px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #1e40af, #38bdf8);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(30, 64, 175, 0.2);
+}
+
+.weather-card h2 {
+  font-size: 26px;
+}
+
+.weather-card h1 {
+  font-size: 60px;
+  margin: 20px 0;
+  color: white;
+}
+
+.weather-card h3 {
+  font-size: 21px;
+  font-weight: normal;
+}
+
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.weather-details h4 {
+  font-size: 16px;
+}
+
+.weather-details p {
+  margin-top: 10px;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  margin-top: 20px;
+}
+
+/* Contact Form */
+
+.contact-page form {
+  max-width: 500px;
+  margin-top: 25px;
+}
+
+.contact-page form div {
+  margin-bottom: 20px;
+}
+
+.contact-page label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.contact-page input,
+.contact-page textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.contact-page button {
+  padding: 12px 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .home-page,
+  .about-page,
+  .contact-page {
+    margin: 25px auto;
+    padding: 18px;
+  }
+
+  .weather-card {
+    padding: 30px 20px;
+  }
+
+  .weather-card h1 {
+    font-size: 45px;
+  }
+
+  .weather-details {
+    gap: 15px;
+  }
+}
